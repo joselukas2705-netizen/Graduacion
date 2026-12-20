@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: felicitaciones-brenda
+    buildCommand: mkdir -p dist && cp index.html castillo.jpg dist/ && cp -R musica dist/
+    staticPublishPath: ./dist
